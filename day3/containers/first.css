@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    /* border: 2px solid red; */
+}
+#container_class{
+    border: 2px solid green;
+    /*! how to remove the default padding of container class : padding: 0px !important; */
+}
+#fluid_class{
+    border: 2px solid red;
+}
+#container_fluid{
+    border: 2px solid yellowgreen;
+    padding: 0px !important;
+}
+#container_fluid_child{
+    border: 2px solid;
+    padding: 0px !important;
+    margin: 0px !important;
+}

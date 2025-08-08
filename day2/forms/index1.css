@@ -1,0 +1,15 @@
+h1{
+    color: red;
+}
+#container_div{
+    border: 2px solid red;
+    margin-top: 20px;
+}
+#four_column{
+    border: 2px solid green;
+}
+#container_fluid{
+    border: 2px solid black;
+    width: 50%;
+    margin-top: 10px;
+}

@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#main_container{
+    border: 2px solid red;
+}
+#column_12{
+    border: 2px solid green;
+}
+#row1{
+    background-color: aqua;
+}
+#row2{
+    /* background-color: green; */
+}
+.column3{
+    border: 2px solid yellow;
+    /* text-align: center; */
+}
+#row3{
+    border: 2px solid pink;
+}
+#row3_col6{
+    border: 2px solid;
+}

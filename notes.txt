@@ -1,0 +1,168 @@
+Bootstrap - 5
+-breakpoints
+-containers(.container,.container-sm,.container-md,.container-lg,.container-xl,.container-xl,.container-xxl,.container-fluid)
+-Grid :
+   * Here in grid we get a 12 columns to adjust our content according to our screens and requirements
+   * .col- (extra small devices - screen width less than 576px)
+   * .col-sm- (small devices - screen width equal to or greater than 576px)
+   * .col-md- (medium devices - screen width equal to or greater than 768px)
+   * .col-lg- (large devices - screen width equal to or greater than 992px)
+   * .col-xl- (xlarge devices - screen width equal to or greater than 1200px)
+   * .col-xxl- (xxlarge devices - screen width equal to or greater than 1400px)
+
+-Auto Column Layout :
+   * this is the feature of bootstarp 5 where we will be dealing with uncontrolled data in 12 columns.
+   * example : it is not possible to divide 7 blocks into 12 columns
+-Row Column classes:
+   * It basically tells in a single line how many column should there
+   * Example : row-col-3 -> this tells that in a single row there should not be more than 3 columns
+   * we can also adjust according to our screens as well
+-Gutter
+   * Gutters are used to give the padding horizontally and margin vertically
+-Buttons
+-Forms
+-Typography
+   * Bootstrap 5 uses a default font-size of 1rem (16px by default), and its line-height is 1.5.
+   * In addition, all <p> elements have margin-top: 0 and margin-bottom: 1rem (16px by default).
+-Tables
+   * 
+-Images
+   * To get the images fitted in a container space that is alloicated, we can use img-thumbnail, and also to make our image responsive we can use img-fluid
+   --- ASSIGNMENT ---
+   --> YOU NEED TO CREATE A THREE OR MULTIPLE ROWN IN WHICH YOU CAB HAVE 3 OR MORE IMAGES WHWNWVER I HOVER OVER THAT IMAGE THE SIZE OF IMAGE SHOULD GET INCREASED USING 
+       TRANSITION PROPERTY OF CSS3
+-Jumbotron
+   * Jumbotron simply means that you should give padding in your container or div, so the content are not sticked to inner border
+-Alerts
+
+-Buttons
+   * Buttons are created with the help of .btn class
+   * The button classess can be used on anchor <a>,<button>,<input> tags.
+   * <input type="submit" class="btn btn-success" value="click">
+   * <input type="submit" class="btn btn-primary" value="click">
+   * <input type="submit" class="btn btn-secondary" value="click">
+   * <input type="submit" class="btn btn-danger" value="click">
+   * <input type="submit" class="btn btn-info" value="click">
+   * <input type="submit" class="btn btn-warning" value="click">
+   * <input type="submit" class="btn btn-dark" value="click">
+   * <input type="submit" class="btn btn-light" value="click">
+   * <input type="submit" class="btn btn-link" value="click">
+   --- Bootstrap Also provide 8 outline\ordered buttons ---
+      * btn-outline-primary
+   --- sizes of button ---
+      * btn-sm -> small
+      * btn-lg -> large size
+   --- block level button --
+      * button will take the full width
+      * use the btn-class and d-grid Helper class on the parent element
+      -- Example : <div class="container">
+                        <div class="row">
+                              <div class="col-md-6 d-grid">
+                                 <button class="btn btn-warning btn-block">click</button>
+                              </div>
+                        </div>
+                     </div>
+      * If you have various block level button u can control using gap- in parent elememnt
+   --- active and disabled button
+-Buttons Groups 
+   * use btn-group on parent element so he buttons will get grouped
+   --- button group sizes ---
+   --- vertical button grouping ---
+      * btn-group-vertical
+
+-Badges 
+   * Badges are used to add additional information to any content:
+   --- Pill Badges ---
+   --- Badge inside and element ---
+-Spinners 
+   * Spinners are used to provide loading fatures
+   * To create a spinner/loader, use the .spinner-border class or spinner-grow 
+-List Groups 
+-Bootstrap Cards 
+   * A card in Bootstrap 5 is a bordered box with some padding around its content. It includes options for headers, footers, content, colors, etc.
+   * use .card to parent and .card-body to its child
+   - You can add header and footer too 
+      * .card-header and .card-footer
+   - Contextual Class 
+      * you can add bg-primary, text-white or anything to the .card class 
+   - Title, Text and Links 
+      * .card-title, .card-text, .card-links you can add inside your .card-body 
+   - Images 
+      * Add .card-img-top or .card-img-bottom to an <img> to place the image at the top or at the bottom inside the card. Note that we have added the image outside the .        card-body to span the entire width:
+   - Card Image overlays(card ke upar text likha hua)
+      * Turn an image into a card background and use .card-img-overlay to add text on top of the image:
+-Dropdown 
+   *  <div class="dropdown">
+         <button type="button" class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown">
+            Dropdown button
+         </button>
+         <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Link 1</a></li>
+            <li><a class="dropdown-item" href="#">Link 2</a></li>
+            <li><a class="dropdown-item" href="#">Link 3</a></li>
+         </ul>
+      </div>
+   - Dropdown Divider
+      * The .dropdown-divider class is used to separate links inside the dropdown menu with a thin horizontal border:
+      * <li><hr class="dropdown-divider"></hr></li>
+   - Dropdown Header 
+      * The .dropdown-header class is used to add headers inside the dropdown menu:
+      * Example : <li><h5 class="dropdown-header">Dropdown header 1</h5></li>
+   - Disabled and Active items
+      * Highlight a specific dropdown item with the .active class (adds a blue background color).
+      * To disable an item in the dropdown menu, use the .disabled class 
+   - Dropdown Position
+ 
+-Accordian and Collapse 
+   - Collapse
+      * Collapsibles are useful when you want to hide and show large amount of content:
+      * Example : ->
+                     <button data-bs-toggle="collapse" data-bs-target="#demo">Collapsible</button>
+                     <div id="demo" class="collapse">
+                        Lorem ipsum dolor text....
+                     </div>
+      * when u are using anchor tag instead of button u should use "href" "instead of data-bs-target"
+      * by default the collapsible content is hidden, u can use .show class to see the content 
+   - Accordian
+      * Groups of collapsible items is know as Accordian
+
+-Progress Bar 
+   * A progress bar can be used to show how far a user is in a process.
+   - Progress Bar Labels
+      * Add text inside the progress bar to show the visible percentage:
+      * <div class="progress mt-5">
+            <div class="progress-bar" style="width: 70%;">70%</div>
+        </div>
+   - Progress Bar Color 
+      * By default, the progress bar is blue (primary). Use any of the contextual background classes to change its color:
+      * <div class="progress">
+           <div class="progress-bar bg-success" style="width:20%"></div>
+        </div>
+   - Striped Progress Bar
+      * Use the .progress-bar-striped class to add stripes to the progress bars:
+      * <div class="progress">
+          <div class="progress-bar progress-bar-striped" style="width:40%"></div>
+        </div>
+   - Animated Progress Bar 
+      * Add the .progress-bar-animated class to animate the progress bar:
+   - Multiple Progress Bar 
+      * <div class="progress mt-4">
+            <div class="progress-bar bg-secondary progress-bar-striped progress-bar-animated" style="width: 40%;">Free Space</div>
+            <div class="progress-bar bg-warning progress-bar-striped progress-bar-animated" style="width: 20%;">Warning</div>
+            <div class="progress-bar bg-danger progress-bar-striped progress-bar-animated" style="width: 10%;">Danger</div>
+        </div>
+-Pagination 
+   * If you have a web site with lots of pages, you may wish to add some sort of pagination to each page.
+   - Active And Disabled :-> .active or .disabled in "li" tag 
+   - Pagination Sizing :-> pagination-lg(large) , pagination-sm(small) or pagination (medium)
+   - Pagination Allignment :
+      * Use utility classes to change the alignment of the pagination:
+-NavBar
+   - Horizontal navbar 
+   - Vertical navbar 
+      * Just Remove navbar-expand from "nav" tag
+   - Centered NavBar 
+      * add "justify-content-centered" to the "nav" tag and remove div tag which has ".container-fluid" class.
+   - Colored Navbar 
+      * Use any of the .bg-color classes to change the background color of the navbar (.bg-primary, .bg-success, .bg-info, .bg-warning, .bg-danger, .bg-secondary, .bg-dark and .bg-light)
+   - Active / Disabled state 

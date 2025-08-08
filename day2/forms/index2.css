@@ -1,0 +1,12 @@
+#container_class{
+    border: 2px solid red;
+}
+#row_class{
+    border: 2px solid green;
+}
+#column_class{
+    border: 2px solid black;
+}
+#inside_col{
+    border: 2px solid blue;
+}

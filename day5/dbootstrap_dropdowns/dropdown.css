@@ -1,0 +1,12 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#main_container{
+    border: 3px solid red;
+    padding: 0px;
+}
+#dropdown1{
+    border: 2px solid green;
+}
